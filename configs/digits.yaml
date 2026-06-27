@@ -1,0 +1,14 @@
+seed: 42
+dataset:
+  name: digits
+  train_fraction: 0.60
+  val_fraction: 0.20
+model:
+  n_atoms: 96
+  lambda_l1: 0.03
+  mu_l2: 0.001
+  max_iter: 25
+  ista_steps: 80
+  tol: 1.0e-7
+evaluation:
+  linear_probe_max_iter: 2000

@@ -1,0 +1,67 @@
+{
+  "basis": {
+    "max_mutual_coherence": 0.4837035098403406,
+    "mean_mutual_coherence": 0.09839055561344986
+  },
+  "config": {
+    "dataset": {
+      "name": "digits",
+      "train_fraction": 0.6,
+      "val_fraction": 0.2
+    },
+    "evaluation": {
+      "linear_probe_max_iter": 2000
+    },
+    "model": {
+      "ista_steps": 80,
+      "lambda_l1": 0.03,
+      "max_iter": 25,
+      "mu_l2": 0.001,
+      "n_atoms": 96,
+      "tol": 1e-07
+    },
+    "seed": 42
+  },
+  "dataset": {
+    "input_dim": 64,
+    "n_classes": 10,
+    "n_test": 360,
+    "n_train": 1078,
+    "n_val": 359,
+    "name": "digits"
+  },
+  "splits": {
+    "test": {
+      "active_code_fraction": 0.5960648148148148,
+      "exact_zero_fraction": 0.4039351851851852,
+      "linear_probe": {
+        "accuracy": 0.9722222222222222,
+        "macro_f1": 0.972062648622129
+      },
+      "reconstruction_mse": 0.00038719594706753974
+    },
+    "train": {
+      "active_code_fraction": 0.5726654298082869,
+      "exact_zero_fraction": 0.42733457019171306,
+      "linear_probe": {
+        "accuracy": 0.9925788497217068,
+        "macro_f1": 0.9925601664839038
+      },
+      "reconstruction_mse": 0.00032561376080867896
+    },
+    "val": {
+      "active_code_fraction": 0.5964484679665738,
+      "exact_zero_fraction": 0.4035515320334262,
+      "linear_probe": {
+        "accuracy": 0.9665738161559888,
+        "macro_f1": 0.966890326682168
+      },
+      "reconstruction_mse": 0.0003793203750430906
+    }
+  },
+  "training": {
+    "final_train_exact_zero_fraction": 0.423102195423624,
+    "final_train_objective": 406.25279548461583,
+    "iterations_ran": 25
+  }
+}
